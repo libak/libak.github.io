@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>ToxicOrNot – Privacy Policy</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding-bottom: 50px;
+        }
+
+        h5 {
+            font-size: 1em;
+            margin-bottom: 0;
+        }
+
+        .container div {
+            width: 600px;
+            max-width: calc(100vw - 32px);
+        }
+    </style>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<main class="container">
+    <div>
+        <h1>Privacy Policy</h1>
+
+        <h2>How we process personal data when you use the ToxicOrNot app</h2>
+        <p>Last updated: 29-11-2026</p>
+
+        <h3>1. Data controller and contact details</h3>
+        <p>ToxicOrNot (“ToxicOrNot”, “we”, “us”, “our”) is the data controller for the personal data we receive and
+            record about you when you use the ToxicOrNot app. Under Article 13 of the General Data Protection
+            Regulation (GDPR) we must give you the following information when we process personal data about you.</p>
+        <p>If you have questions about how we process your personal data, you are always welcome to contact us:</p>
+        <ul>
+            <li>Libak IT ApS</li>
+            <li>CVR no.: 42199923</li>
+            <li>Phone: +45 60629905</li>
+            <li><a href="mailto:support@libakit.dk">support@libakit.dk</a></li>
+        </ul>
+        <p>ToxicOrNot has no user accounts. We do not ask for your name, email address or location.</p>
+
+        <h3>2. Processing of your data</h3>
+        <h4>Purposes</h4>
+        <ul>
+            <li>Analysing the products you scan and showing you the result</li>
+            <li>Handling your free scan and subscription purchases</li>
+            <li>Preventing abuse of free scans and protecting the service</li>
+            <li>Finding and fixing errors and following the cost of the service</li>
+            <li>Improving the app from usage statistics</li>
+            <li>Handling reports of wrong results</li>
+        </ul>
+
+        <h4>Categories of personal data and legal basis</h4>
+        <h5>Ordinary personal data</h5>
+        <p>For these purposes we process the following ordinary personal data:</p>
+        <ul>
+            <li>A random device ID, created by our server the first time you open the app. We cannot tell who you are
+                from it. It is shown shortened in Settings, so you can quote it when you contact us.
+            </li>
+            <li>The barcodes you scan, and the photos you take of ingredient labels</li>
+            <li>Your scans: time, type of scan, result, verdict, the AI model used and its cost, linked to your device
+                ID
+            </li>
+            <li>On Android: a one-way hash of the phone's Android ID, sent when the app registers. We use it only to
+                recognise a reinstall, so deleting and reinstalling the app does not give a new free scan.
+            </li>
+            <li>An attestation token from Google Play Integrity (Android) or Apple App Attest (iPhone), which proves
+                that a request comes from the real app on a real device
+            </li>
+            <li>Your IP address, which is used to limit how many requests can come from one network</li>
+            <li>Platform, app version and country (derived from your IP address)</li>
+            <li>Subscription status and purchase events (trial started, subscribed, renewed, cancelled, expired),
+                linked to your device ID
+            </li>
+            <li>Usage events from the app, such as onboarding completed, scanner opened and paywall shown, linked to
+                your device ID. These are only sent if you allow it in the app.
+            </li>
+            <li>When you report a wrong result: the reason you choose and the comment you write</li>
+        </ul>
+        <p>Your scan history and label photos are stored only on your phone.</p>
+        <p>Scans and purchases are processed under GDPR Article 6(1)(b) (performance of a contract). Abuse prevention,
+            rate limits, error and cost tracking, request statistics and reports are processed under Article 6(1)(f)
+            (our legitimate interest in running, securing and improving the app). Usage events from the app are
+            processed under Article 6(1)(a) (consent), which you can withdraw at any time in the app.</p>
+
+        <h4>How the analysis works</h4>
+        <p>When you scan a barcode, we look up the product in Open Food Facts, Open Beauty Facts and Open Products
+            Facts. Only the barcode is sent to them, not your device ID. The ingredient list, or the photo of the
+            label, is then analysed by an AI model from Anthropic (Claude). The result for a barcode is stored without
+            your device ID and shown to everyone who scans the same product.</p>
+        <p>A label photo is held on our server only until it has been analysed, and is then deleted. Label photos are
+            never stored with the result.</p>
+
+        <h3>3. Categories of recipients</h3>
+        <p>We entrust personal data to the following data processors on the basis of data processing agreements:</p>
+        <ul>
+            <li>Cloudflare (servers, database, request statistics)</li>
+            <li>Anthropic (AI analysis of ingredient lists and label photos). Anthropic does not use the data to train
+                its models.
+            </li>
+            <li>Google Firebase App Check with Google Play Integrity, and Apple App Attest (verifying that requests
+                come from the real app)
+            </li>
+            <li>RevenueCat (handling subscriptions)</li>
+            <li>Google Play and the Apple App Store (payment, subscriptions and app updates)</li>
+        </ul>
+        <p>Personal data may be transferred to third countries such as the USA. In that case the transfer takes place
+            with the necessary safeguards based on the European Commission's Standard Contractual Clauses.</p>
+
+        <h3>4. Retention of personal data</h3>
+        <ul>
+            <li>Label photos are deleted as soon as they have been analysed. The scan job itself is deleted after 24
+                hours.
+            </li>
+            <li>Request statistics (device ID, barcode, verdict, country, platform and app version) are kept for 3
+                months.
+            </li>
+            <li>Usage and purchase events are kept for 400 days.</li>
+            <li>Reports of wrong results are kept for 90 days.</li>
+            <li>IP addresses are only kept as counters for the current day.</li>
+            <li>Your device ID, the hashed Android ID, your scan counts and the cost of your scans are kept as long as
+                the service runs, so free scans and subscriptions carry over. Contact us with your device ID to have
+                them deleted.
+            </li>
+            <li>Your scan history is stored only on your phone. You can clear it in Settings, and it is deleted when
+                you delete the app.
+            </li>
+        </ul>
+
+        <h3>5. Your rights as a data subject</h3>
+        <p>In connection with our processing of personal data about you, you have the following rights under the GDPR
+            – with the limitations that follow from it – which you can exercise against us:</p>
+        <ul>
+            <li><strong>Right of access</strong> – under Article 15 you have the right to see the data we process
+                about you, along with further information.
+            </li>
+            <li><strong>Right to rectification</strong> – under Article 16 you have the right to have inaccurate data
+                about yourself corrected.
+            </li>
+            <li><strong>Right to erasure</strong> – under Article 17 you have the right, in special cases, to have
+                data about you deleted before our normal deletion takes place.
+            </li>
+            <li><strong>Right to restriction of processing</strong> – under Article 18 you have the right, in certain
+                cases, to have the processing of your personal data restricted. If you have this right, we may in
+                future only process the data – apart from storing it – with your consent, or to establish, exercise or
+                defend legal claims, or to protect a person or important public interests.
+            </li>
+            <li><strong>Right to data portability</strong> – under Article 20 you have the right, in certain cases, to
+                receive your personal data in a structured, commonly used and machine-readable format, and to have it
+                transferred from one data controller to another without hindrance.
+            </li>
+            <li><strong>Right to object</strong> – under Article 21 you have the right, in certain cases, to object to
+                our otherwise lawful processing of your personal data.
+            </li>
+        </ul>
+        <p>You can exercise your rights by contacting us at the phone number or email address above. Include the device
+            ID shown in Settings, so we can find your data. When we have received your request, we look into whether
+            we can meet it. We reply as quickly as possible within 1 month, and at the latest 3 months after we have
+            received your request.</p>
+
+        <h3>6. Your right to complain</h3>
+        <p>You can complain about our processing of your personal data to the Danish Data Protection Agency
+            (Datatilsynet). You can find its contact details at <a
+                    href="https://www.datatilsynet.dk/generelt-om-databeskyttelse/klage-til-datatilsynet">https://www.datatilsynet.dk/generelt-om-databeskyttelse/klage-til-datatilsynet</a>.
+        </p>
+
+        <h2>How we process personal data in ToxicOrNot customer support</h2>
+        <p>Last updated: 29-11-2026</p>
+
+        <h3>1. Data controller and contact details</h3>
+        <p>ToxicOrNot is the data controller for the personal data we receive and record about you in customer support.
+            The contact details are given above.</p>
+
+        <h3>2. Processing of your data</h3>
+        <h4>Purposes</h4>
+        <ul>
+            <li>Customer support</li>
+            <li>Administration of the app</li>
+        </ul>
+        <h4>Categories of personal data and legal basis</h4>
+        <h5>Ordinary personal data</h5>
+        <p>For these purposes we process the following ordinary personal data:</p>
+        <ul>
+            <li>Email address or phone number</li>
+            <li>The content of your message, and the device ID if you include it</li>
+        </ul>
+        <p>This personal data is processed under GDPR Article 6(1)(f) (legitimate interest in providing customer
+            support).</p>
+
+        <h3>3. Categories of recipients</h3>
+        <p>We entrust personal data to our data processors on the basis of data processing agreements. This may involve
+            transfers to third countries such as the USA, with the necessary safeguards based on the European
+            Commission's Standard Contractual Clauses.</p>
+
+        <h3>4. Retention of personal data</h3>
+        <p>We do not keep your personal data longer than needed for the purpose it is processed for.</p>
+
+        <h3>5. Your rights and right to complain</h3>
+        <p>You have the same rights and right to complain as described above.</p>
+    </div>
+</main>
+</body>
+</html>
