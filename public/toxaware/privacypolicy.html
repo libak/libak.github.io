@@ -54,6 +54,7 @@
             <li>Preventing abuse of free scans and protecting the service</li>
             <li>Finding and fixing errors and following the cost of the service</li>
             <li>Improving the app from usage statistics</li>
+            <li>Measuring which of our ads lead to installs and purchases (only if you allow usage statistics)</li>
             <li>Handling reports of wrong results</li>
         </ul>
 
@@ -89,14 +90,22 @@
                 linked to your device ID
             </li>
             <li>When you report a wrong result: the reason you choose and the comment you write</li>
+            <li>If you allow usage statistics: the app's Google (Firebase Analytics) and Meta components send Google
+                and Meta app installs and opens, purchases, onboarding completed, your first scan, an app instance ID
+                from each of them and your phone's advertising ID. On iPhone the advertising ID is only sent if you
+                also allow tracking when iOS asks. We give the two app instance IDs to RevenueCat, so it can report
+                trials, purchases and renewals to Google and Meta.
+            </li>
         </ul>
         <p>Your scan history and label photos are stored on your phone, not on our servers. On Android, the scan
             history (not the label photos) is included in your phone's Google backup, if you have it turned on.</p>
         <p>Scans and purchases are processed under GDPR Article 6(1)(b) (performance of a contract). Abuse prevention,
             rate limits, error and cost tracking, request statistics, reports, the install campaign and the steps our server records (app registered, scan
             submitted, result shown, scan refused) are processed under Article 6(1)(f) (our legitimate interest in
-            running, securing and improving the app). These are recorded whether or not you allow usage events. Usage events from the app are
-            processed under Article 6(1)(a) (consent), which you can withdraw at any time in the app.</p>
+            running, securing and improving the app). These are recorded whether or not you allow usage events. Usage events from the app and
+            the data sent to Google and Meta are processed under Article 6(1)(a) (consent), which you can withdraw at
+            any time by turning off "Share usage statistics" in Settings. On iPhone you can also turn off tracking in
+            iOS Settings under Privacy &amp; Security &gt; Tracking.</p>
 
         <h4>How the analysis works</h4>
         <p>When you scan a barcode, we look up the product in Open Food Facts, Open Beauty Facts and Open Products
@@ -125,6 +134,12 @@
             this policy.</p>
         <p>Other recipients: Open Food Facts, Open Beauty Facts and Open Products Facts receive the barcodes you
             scan from our server, and your IP address when your phone loads a product photo from them.</p>
+        <p>If you allow usage statistics, Google (Firebase Analytics and Google Ads) and Meta Platforms Ireland (Meta
+            ads) receive the data described above to measure our ads, also from RevenueCat. They also process it as
+            independent controllers under their own privacy policies:
+            <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and
+            <a href="https://www.facebook.com/privacy/policy">https://www.facebook.com/privacy/policy</a>. We do not
+            sell your data.</p>
         <p>Personal data may be transferred to third countries such as the USA. In that case the transfer takes place
             with the necessary safeguards based on the European Commission's Standard Contractual Clauses.</p>
 
@@ -145,6 +160,9 @@
                 months.
             </li>
             <li>Usage, purchase and server events, including the install campaign, are kept for 400 days.</li>
+            <li>Data sent to Google and Meta is kept under their retention rules; in our Google Analytics property,
+                event data is kept for at most 14 months.
+            </li>
             <li>Reports of wrong results are kept for 90 days.</li>
             <li>IP addresses are only kept as counters for the current day.</li>
             <li>Error logs on our servers, which can include your device ID and IP address, are deleted by Cloudflare
