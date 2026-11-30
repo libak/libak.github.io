@@ -31,10 +31,10 @@
         <h1>Privacy Policy</h1>
 
         <h2>How we process personal data when you use the ToxAware app</h2>
-        <p>Last updated: 29-11-2026</p>
+        <p>Last updated: 30-11-2026</p>
 
         <h3>1. Data controller and contact details</h3>
-        <p>ToxAware (“ToxAware”, “we”, “us”, “our”) is the data controller for the personal data we receive and
+        <p>Libak IT ApS (“we”, “us”, “our”) is the data controller for the personal data we receive and
             record about you when you use the ToxAware app. Under Article 13 of the General Data Protection
             Regulation (GDPR) we must give you the following information when we process personal data about you.</p>
         <p>If you have questions about how we process your personal data, you are always welcome to contact us:</p>
@@ -82,12 +82,18 @@
             <li>Usage events from the app, such as onboarding completed, scanner opened and paywall shown, linked to
                 your device ID. These are only sent if you allow it in the app.
             </li>
+            <li>On Android: the campaign that led you to install the app (utm source, medium, campaign, content and
+                term, and Google Ads click ID), read from the Google Play install referrer when the app registers,
+                linked to your device ID
+            </li>
             <li>When you report a wrong result: the reason you choose and the comment you write</li>
         </ul>
-        <p>Your scan history and label photos are stored only on your phone.</p>
+        <p>Your scan history and label photos are stored on your phone, not on our servers. On Android, the scan
+            history (not the label photos) is included in your phone's Google backup, if you have it turned on.</p>
         <p>Scans and purchases are processed under GDPR Article 6(1)(b) (performance of a contract). Abuse prevention,
-            rate limits, error and cost tracking, request statistics and reports are processed under Article 6(1)(f)
-            (our legitimate interest in running, securing and improving the app). Usage events from the app are
+            rate limits, error and cost tracking, request statistics, reports, the install campaign and the steps our server records (app registered, scan
+            submitted, result shown, scan refused) are processed under Article 6(1)(f) (our legitimate interest in
+            running, securing and improving the app). These are recorded whether or not you allow usage events. Usage events from the app are
             processed under Article 6(1)(a) (consent), which you can withdraw at any time in the app.</p>
 
         <h4>How the analysis works</h4>
@@ -95,13 +101,15 @@
             Facts. Only the barcode is sent to them, not your device ID. The ingredient list, or the photo of the
             label, is then analysed by an AI model from Anthropic (Claude). The result for a barcode is stored without
             your device ID and shown to everyone who scans the same product.</p>
+        <p>The product photo shown with a barcode result is loaded by your phone directly from the Open Facts
+            database, which therefore receives your IP address.</p>
         <p>A label photo is held on our server only until it has been analysed, and is then deleted. Label photos are
             never stored with the result.</p>
 
         <h3>3. Categories of recipients</h3>
         <p>We entrust personal data to the following data processors on the basis of data processing agreements:</p>
         <ul>
-            <li>Cloudflare (servers, database, request statistics)</li>
+            <li>Cloudflare (servers, database, request statistics and error logs)</li>
             <li>Anthropic (AI analysis of ingredient lists and label photos). Anthropic does not use the data to train
                 its models.
             </li>
@@ -122,12 +130,15 @@
             <li>Request statistics (device ID, barcode, verdict, country, platform and app version) are kept for 3
                 months.
             </li>
-            <li>Usage and purchase events are kept for 400 days.</li>
+            <li>Usage, purchase and server events, including the install campaign, are kept for 400 days.</li>
             <li>Reports of wrong results are kept for 90 days.</li>
             <li>IP addresses are only kept as counters for the current day.</li>
+            <li>Error logs on our servers, which can include your device ID and IP address, are deleted by Cloudflare
+                after at most 7 days.
+            </li>
             <li>Your device ID, the hashed Android ID, your scan counts and the cost of your scans are kept as long as
                 the service runs, so free scans and subscriptions carry over. Contact us with your device ID to have
-                them deleted.
+                them deleted. On iPhone the device ID is kept in the Keychain, so it remains after you delete the app.
             </li>
             <li>Your scan history is stored only on your phone. You can clear it in Settings, and it is deleted when
                 you delete the app.
@@ -172,10 +183,10 @@
         </p>
 
         <h2>How we process personal data in ToxAware customer support</h2>
-        <p>Last updated: 29-11-2026</p>
+        <p>Last updated: 30-11-2026</p>
 
         <h3>1. Data controller and contact details</h3>
-        <p>ToxAware is the data controller for the personal data we receive and record about you in customer support.
+        <p>Libak IT ApS is the data controller for the personal data we receive and record about you in customer support.
             The contact details are given above.</p>
 
         <h3>2. Processing of your data</h3>
