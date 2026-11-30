@@ -1,5 +1,5 @@
-// GitHub Pages may answer /x with the x/ directory instead of x.html when both exist (e.g. /toxicornot and
-// /toxicornot/privacypolicy), so give such directories an index.html copy of x.html.
+// GitHub Pages may answer /x with the x/ directory instead of x.html when both exist (e.g. /toxaware and
+// /toxaware/privacypolicy), so give such directories an index.html copy of x.html.
 import {copyFileSync, existsSync, readdirSync, statSync} from "node:fs";
 import {join} from "node:path";
 
